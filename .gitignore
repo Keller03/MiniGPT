@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Training data
+data/
+*.csv
+*.pt
+*.pth
+
+# Checkpoints
+checkpoints/
+
+# Weights & Biases
+wandb/
+
+# Secrets
+.env
+.env.*
+.netrc
+*.key
+
+# IDE
+.vscode/
